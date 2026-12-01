@@ -1,26 +1,12 @@
 # 👋 Hey, I'm Nithishkumar K
 
-\<div align="center">
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=9B7BFF&center=true&vCenter=true&width=900&lines=Machine+Learning+Engineer+%F0%9F%A4%96;AI+%26+Generative+AI+Developer+%F0%9F%A7%A0;Full+Stack+Developer+%F0%9F%92%BB;Backend+%26+Data+Engineer+%E2%9A%A1;Building+Intelligent+Products+%F0%9F%9A%80)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=9B7BFF&center=true&vCenter=true&width=900&lines=Machine+Learning+Engineer+%F0%9F%A4%96;AI+%26+Generative+AI+Developer+%F0%9F%A7%A0;Full+Stack+Developer+%F0%9F%92%BB;Backend+%26+Data+Engineer+%E2%9A%A1;Building+Intelligent+Products+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&duration=3000\&pause=900\&color=9B7BFF\&center=true\&vCenter=true\&width=900\&lines=Machine+Learning+Engineer+%F0%9F%A4%96;AI+%26+Generative+AI+Developer+%F0%9F%A7%A0;Full+Stack+Developer+%F0%9F%92%BB;Backend+%26+Data+Engineer+%E2%9A%A1;Building+Intelligent+Products+%F0%9F%9A%80)" />
+[![GitHub](https://img.shields.io/badge/GitHub-Nithish464-181717?style=for-the-badge&logo=github)](https://github.com/Nithish464)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nithishkumar464/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nithishkumar.k464@gmail.com)
 
-\<br/>
-
-\<a href="[https://github.com/Nithish464](https://github.com/Nithish464)">
-\<img src="[https://img.shields.io/badge/GitHub-Nithish464-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Nithish464-181717?style=for-the-badge\&logo=github)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/nithishkumar464/](https://www.linkedin.com/in/nithishkumar464/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-\</a>
-\<a href="mailto\:nithishkumar.k464\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=Nithish464&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Nithish464\&style=for-the-badge\&color=8B5CF6\&label=PROFILE+VIEWS)" />
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=Nithish464&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS)
 
 ---
 
@@ -45,332 +31,229 @@ I enjoy transforming complex problems into practical, scalable and user-focused 
 
 ### 🤖 AI / GENERATIVE AI / MACHINE LEARNING
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn)" />
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
-\</p>
+![Python](https://skillicons.dev/icons?i=python)
+![TensorFlow](https://skillicons.dev/icons?i=tensorflow)
+![PyTorch](https://skillicons.dev/icons?i=pytorch)
+![Scikit-learn](https://skillicons.dev/icons?i=sklearn)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ### 🌐 FRONTEND DEVELOPMENT
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,redux](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,redux)" />
-\</p>
+![React](https://skillicons.dev/icons?i=react)
+![Next.js](https://skillicons.dev/icons?i=nextjs)
+![JavaScript](https://skillicons.dev/icons?i=javascript)
+![TypeScript](https://skillicons.dev/icons?i=typescript)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![Tailwind](https://skillicons.dev/icons?i=tailwind)
+![Redux](https://skillicons.dev/icons?i=redux)
 
 ### ⚙️ BACKEND DEVELOPMENT
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django)" />
-\</p>
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Flask](https://skillicons.dev/icons?i=flask)
+![Django](https://skillicons.dev/icons?i=django)
 
 ### 🗄️ DATABASES & DATA ENGINEERING
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis,docker](https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis,docker)" />
-\</p>
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![SQLite](https://skillicons.dev/icons?i=sqlite)
+![Redis](https://skillicons.dev/icons?i=redis)
+![Docker](https://skillicons.dev/icons?i=docker)
 
 ### 📊 DATA ANALYTICS & VISUALIZATION
 
-\<p>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-\</p>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### 🛠️ TOOLS & WORKFLOW
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman](https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman)" />
-\<img src="[https://img.shields.io/badge/BullMQ-CB3837?style=for-the-badge&logo=npm&logoColor=white](https://img.shields.io/badge/BullMQ-CB3837?style=for-the-badge\&logo=npm\&logoColor=white)" />
-\</p>
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Postman](https://skillicons.dev/icons?i=postman)
+![Docker](https://skillicons.dev/icons?i=docker)
 
 ---
 
 ## 🏆 FEATURED PROJECTS
 
-\<div align="center">
-
-### 🚀 Building Intelligent Solutions Across AI, ML & Full Stack
-
-\</div>
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🩺 Study Doctor
-
+### 🩺 1. Study Doctor
 **AI-Powered Diagnostic Study Assistant**
 
 An intelligent study platform that transforms personal learning materials into interactive assessments, identifies knowledge gaps and generates adaptive revision plans.
 
-**Tech Stack**
+**Tech Stack:** Python, FastAPI, React, ChromaDB, Gemini
 
-`Python` `FastAPI` `React` `ChromaDB` `Gemini`
+[↗ Explore Repository](https://github.com/Nithish464/study-doctor)
 
-\<a href="[https://github.com/Nithish464/study-doctor](https://github.com/Nithish464/study-doctor)">↗ Explore Repository\</a>
+---
 
-\</td>
-\<td width="50%" valign="top">
-
-### 📊 Orbit Analytics Agent
-
+### 📊 2. Orbit Analytics Agent
 **Natural Language Business Intelligence**
 
 A full-stack analytics platform that converts business questions into validated SQL queries and interactive visualizations.
 
-**Tech Stack**
+**Tech Stack:** React, TypeScript, FastAPI, SQLite, Gemini/Ollama
 
-`React` `TypeScript` `FastAPI` `SQLite`
+[↗ Explore Repository](https://github.com/Nithish464/orbit-analytics-agent)
 
-\<a href="[https://github.com/Nithish464/orbit-analytics-agent](https://github.com/Nithish464/orbit-analytics-agent)">↗ Explore Repository\</a>
+---
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
-
-### 🧠 AI Research Knowledge Assistant
-
+### 🧠 3. AI Research Knowledge Assistant
 **RAG-Based Research Intelligence**
 
 An AI-powered knowledge platform featuring semantic search, keyword search, hybrid retrieval, document classification and multi-document summarization.
 
-**Tech Stack**
+**Tech Stack:** Python, LangChain, RAG, TensorFlow
 
-`Python` `LangChain` `RAG` `TensorFlow`
+[↗ Explore Repository](https://github.com/Nithish464/ai-research-knowledge-assistant)
 
-\<a href="[https://github.com/Nithish464/ai-research-knowledge-assistant](https://github.com/Nithish464/ai-research-knowledge-assistant)">↗ Explore Repository\</a>
+---
 
-\</td>
-\<td width="50%" valign="top">
-
-### 🔍 Fraud Detection ML
-
+### 🔍 4. Fraud Detection ML
 **Explainable Machine Learning**
 
 A credit card fraud detection pipeline using XGBoost and SHAP for fraud classification and explainable predictions.
 
-**Tech Stack**
-
-`Python` `XGBoost` `Scikit-learn` `SHAP` `FastAPI`
+**Tech Stack:** Python, XGBoost, Scikit-learn, SHAP, FastAPI
 
 **Reported Result:** 98% ROC-AUC
 
-\<a href="[https://github.com/Nithish464/fraud-detection-ml](https://github.com/Nithish464/fraud-detection-ml)">↗ Explore Repository\</a>
+[↗ Explore Repository](https://github.com/Nithish464/fraud-detection-ml)
 
-\</td>
-\</tr>
+---
 
-\<tr>
-\<td width="50%" valign="top">
-
-### 📈 Stock MLOps Decision System
-
+### 📈 5. Stock MLOps Decision System
 **Drift-Aware Prediction System**
 
 A machine learning decision platform combining prediction confidence and data distribution shift to support more reliable stock predictions.
 
-**Tech Stack**
+**Tech Stack:** Python, FastAPI, XGBoost, MLOps
 
-`Python` `FastAPI` `XGBoost` `MLOps`
+[↗ Explore Repository](https://github.com/Nithish464/stock-mlops-decision-system)
 
-\<a href="[https://github.com/Nithish464/stock-mlops-decision-system](https://github.com/Nithish464/stock-mlops-decision-system)">↗ Explore Repository\</a>
+---
 
-\</td>
-\<td width="50%" valign="top">
-
-### ⚙️ E-commerce Data Engineering Platform
-
+### ⚙️ 6. E-commerce Data Engineering Platform
 **End-to-End Data Engineering**
 
 A data engineering platform featuring ETL pipelines, PostgreSQL integration, real-time CRUD operations and automated analytics.
 
-**Tech Stack**
+**Tech Stack:** Python, FastAPI, PostgreSQL, React, Docker
 
-`Python` `FastAPI` `PostgreSQL` `React` `Docker`
+[↗ Explore Repository](https://github.com/Nithish464/ecommerce-data-engineering-platform)
 
-\<a href="[https://github.com/Nithish464/ecommerce-data-engineering-platform](https://github.com/Nithish464/ecommerce-data-engineering-platform)">↗ Explore Repository\</a>
+---
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
-
-### 🚀 ReachInbox Email Scheduler
-
+### 🚀 7. ReachInbox Email Scheduler
 **Distributed Background Job Processing**
 
 A scalable email scheduling platform featuring background job queues, Redis-based processing and scheduling workflows.
 
-**Tech Stack**
+**Tech Stack:** TypeScript, Node.js, BullMQ, Redis, PostgreSQL, Next.js
 
-`TypeScript` `Node.js` `BullMQ` `Redis` `PostgreSQL`
+[↗ Explore Repository](https://github.com/Nithish464/reachinbox-email-scheduler)
 
-\<a href="[https://github.com/Nithish464/reachinbox-email-scheduler](https://github.com/Nithish464/reachinbox-email-scheduler)">↗ Explore Repository\</a>
+---
 
-\</td>
-\<td width="50%" valign="top">
-
-### 📋 Project Management System
-
+### 📋 8. Project Management System
 **Full Stack Project Management**
 
 A project and task management application featuring authentication, task workflows, dashboard analytics, search and filtering.
 
-**Tech Stack**
+**Tech Stack:** React, Node.js, Express, PostgreSQL, Prisma
 
-`React` `Node.js` `Express` `PostgreSQL` `Prisma`
+[↗ Explore Repository](https://github.com/Nithish464/project-management-system)
 
-\<a href="[https://github.com/Nithish464/project-management-system](https://github.com/Nithish464/project-management-system)">↗ Explore Repository\</a>
+---
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
-
-### 💹 Sales Revenue Performance Analytics
-
+### 💹 9. Sales Revenue Performance Analytics
 **Business Intelligence & Analytics**
 
 A business analytics solution exploring revenue, profitability, product performance, sales channels and regional trends.
 
-**Tech Stack**
+**Tech Stack:** SQL, Power BI, Excel
 
-`SQL` `Power BI` `Excel`
-
-\<a href="[https://github.com/Nithish464/sales-revenue-performance-analytics](https://github.com/Nithish464/sales-revenue-performance-analytics)">↗ Explore Repository\</a>
-
-\</td>
-\<td width="50%" valign="top">
-
-### 💡 Explore More
-
-Discover additional projects across AI, Machine Learning, Full Stack Development, Mobile Applications and Data Analytics.
-
-\<a href="[https://github.com/Nithish464?tab=repositories](https://github.com/Nithish464?tab=repositories)">↗ Browse All Repositories\</a>
-
-\</td>
-\</tr>
-\</table>
+[↗ Explore Repository](https://github.com/Nithish464/sales-revenue-performance-analytics)
 
 ---
 
 ## 🧪 MORE PROJECTS & EXPERIMENTS
 
-| Project                                                                                                    | Domain             | Technologies                       |
-| ---------------------------------------------------------------------------------------------------------- | ------------------ | ---------------------------------- |
-| [AI Resume Screener](https://github.com/Nithish464/ai-resume-screener)                                     | Generative AI      | FastAPI, React, Gemini, PostgreSQL |
-| [Legal LLM Fine-Tuning](https://github.com/Nithish464/legal-llm-finetune)                                  | LLM Engineering    | Mistral-7B, QLoRA                  |
-| [Tamil Sentiment Analysis](https://github.com/Nithish464/tamil-sentiment-ml)                               | NLP                | mBERT, FastAPI, Gradio             |
-| [AI Travel Planner](https://github.com/Nithish464/ai-travel-planner)                                       | Full Stack AI      | Next.js, Node.js, MongoDB, Gemini  |
-| [ChatSphere](https://github.com/Nithish464/chatsphere)                                                     | Full Stack         | MERN, Socket.IO, Redux             |
-| [Campus Vote X](https://github.com/Nithish464/campus-vote-x)                                               | Full Stack         | React, TypeScript, FastAPI         |
-| [FLAM AI Study Deck](https://github.com/Nithish464/flam-ai-study-deck)                                     | Generative AI      | React, Express, Gemini             |
-| [MediCare HMS](https://github.com/Nithish464/MediCare-HMS-)                                                | Full Stack         | MERN, JWT                          |
-| [Stock Prediction ML](https://github.com/Nithish464/stock-prediction-ml)                                   | Time Series ML     | LSTM, Prophet, Python              |
-| [Customer Churn Prediction](https://github.com/Nithish464/customer-churn-prediction)                       | Machine Learning   | Python, Scikit-learn               |
-| [Supply Chain Delay Analysis](https://github.com/Nithish464/supply-chain-delay-analysis)                   | Data Science       | Random Forest, Python              |
-| [Sales Performance Dashboard](https://github.com/Nithish464/sales-performance-dashboard)                   | Analytics          | BigQuery, SQL, Looker Studio       |
-| [Workforce Operations Analytics](https://github.com/Nithish464/workforce-operations-performance-analytics) | Data Analytics     | SQL, Tableau, Excel                |
-| [Customer Retention Analysis](https://github.com/Nithish464/customer-retention-churn-analysis)             | Data Analytics     | SQL, Power BI, Excel               |
-| [Pennywise Finance Tracker](https://github.com/Nithish464/pennywise-finance-tracker)                       | Mobile Development | Flutter, Dart                      |
-| [TripMate Travel Planner](https://github.com/Nithish464/tripmate-travel-planner)                           | Mobile Development | Flutter, Dart                      |
+| Project | Domain | Technologies |
+|---|---|---|
+| [AI Resume Screener](https://github.com/Nithish464/ai-resume-screener) | Generative AI | FastAPI, React, Gemini, PostgreSQL |
+| [Legal LLM Fine-Tuning](https://github.com/Nithish464/legal-llm-finetune) | LLM Engineering | Mistral-7B, QLoRA |
+| [Tamil Sentiment Analysis](https://github.com/Nithish464/tamil-sentiment-ml) | NLP | mBERT, FastAPI, Gradio |
+| [AI Travel Planner](https://github.com/Nithish464/ai-travel-planner) | Full Stack AI | Next.js, Node.js, MongoDB, Gemini |
+| [ChatSphere](https://github.com/Nithish464/chatsphere) | Full Stack | MERN, Socket.IO, Redux |
+| [Campus Vote X](https://github.com/Nithish464/campus-vote-x) | Full Stack | React, TypeScript, FastAPI |
+| [FLAM AI Study Deck](https://github.com/Nithish464/flam-ai-study-deck) | Generative AI | React, Express, Gemini |
+| [MediCare HMS](https://github.com/Nithish464/MediCare-HMS-) | Full Stack | MERN, JWT |
+| [Stock Prediction ML](https://github.com/Nithish464/stock-prediction-ml) | Time Series ML | LSTM, Prophet |
+| [Customer Churn Prediction](https://github.com/Nithish464/customer-churn-prediction) | Machine Learning | Python, Scikit-learn |
+| [Supply Chain Delay Analysis](https://github.com/Nithish464/supply-chain-delay-analysis) | Data Science | Random Forest, Python |
+| [Sales Performance Dashboard](https://github.com/Nithish464/sales-performance-dashboard) | Analytics | BigQuery, SQL, Looker Studio |
+| [Workforce Operations Analytics](https://github.com/Nithish464/workforce-operations-performance-analytics) | Analytics | SQL, Tableau, Excel |
+| [Customer Retention Analysis](https://github.com/Nithish464/customer-retention-churn-analysis) | Analytics | SQL, Power BI, Excel |
+| [Pennywise Finance Tracker](https://github.com/Nithish464/pennywise-finance-tracker) | Mobile | Flutter, Dart |
+| [TripMate Travel Planner](https://github.com/Nithish464/tripmate-travel-planner) | Mobile | Flutter, Dart |
+| [MediQueue Clinic App](https://github.com/Nithish464/mediqueue-clinic-app) | Mobile | Flutter, Dart |
+| [CampusPulse](https://github.com/Nithish464/campuspulse) | Mobile | React Native |
+| [MemoryLens](https://github.com/Nithish464/memorylens) | Mobile AI | React Native, Expo |
+
+[![Explore All Repositories](https://img.shields.io/badge/Explore-All_My_Repositories-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Nithish464?tab=repositories)
 
 ---
 
 ## 📊 GITHUB ANALYTICS
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nithish464&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Nithish464&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Nithish464\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&rank_icon=github)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish464&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish464&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish464\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Nithish464&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Nithish464\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=Nithish464&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🐍 CONTRIBUTION JOURNEY
 
-\<div align="center">
-
-\<img src="[https://raw.githubusercontent.com/Nithish464/Nithish464/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Nithish464/Nithish464/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
-
-\</div>
+![Contribution Snake](https://raw.githubusercontent.com/Nithish464/Nithish464/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
 ## 🎯 CURRENT FOCUS
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🤖 Generative AI
-
-- Large Language Models
-- Retrieval-Augmented Generation
-- AI Agents & Tool Calling
-- Model Fine-Tuning
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🧠 Machine Learning
-
-- Predictive Modeling
-- Model Optimization
-- Explainable AI
-- Model Deployment
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🌐 Full Stack Engineering
-
-- React & Next.js
-- REST API Development
-- Backend Architecture
-- Database Design
-
-\</td>
-\<td width="50%" valign="top">
-
-### 📊 Data & Analytics
-
-- SQL & Data Analysis
-- ETL Pipelines
-- Business Intelligence
-- Data Visualization
-
-\</td>
-\</tr>
-\</table>
+| Area | What I'm Exploring |
+|---|---|
+| 🤖 Generative AI | LLMs, RAG, AI Agents and Tool Calling |
+| 🧠 Machine Learning | Predictive Modeling, Explainable AI and Deployment |
+| 🌐 Full Stack | React, Next.js and Scalable Web Applications |
+| ⚡ Backend | FastAPI, REST APIs and Database Architecture |
+| 📊 Data Science | SQL, ETL Pipelines and Business Intelligence |
 
 ---
 
 ## 🤝 LET'S CONNECT
 
-\<div align="center">
-
 ### Have an interesting idea? Let's build something amazing!
 
-\<a href="[https://www.linkedin.com/in/nithishkumar464/](https://www.linkedin.com/in/nithishkumar464/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Lets_Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Lets_Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="mailto\:nithishkumar.k464\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://github.com/Nithish464](https://github.com/Nithish464)"> \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" /> \</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nithishkumar464/)
 
-\<br/>\<br/>
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nithishkumar.k464@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/Nithish464)
 
 **💼 Open to Opportunities**
 
@@ -378,8 +261,6 @@ Machine Learning Engineer | AI Engineer | Generative AI Developer | Full Stack D
 
 📍 Chennai, India | Open to Remote Opportunities
 
-\<br/>
+---
 
 *Building today. Innovating tomorrow.* ⚡
-
-\</div>
