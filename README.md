@@ -219,17 +219,32 @@ A business analytics solution exploring revenue, profitability, product performa
 
 ## 📊 GITHUB ANALYTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nithish464&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github)
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nithish464&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nithish464&theme=tokyonight" alt="Top Languages" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish464&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Nithish464&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats Backup" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Nithish464&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nithish464&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nithish464&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 🐍 CONTRIBUTION JOURNEY
 
-![Contribution Snake](https://raw.githubusercontent.com/Nithish464/Nithish464/output/github-contribution-grid-snake-dark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithish464/Nithish464/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nithish464/Nithish464/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Nithish464/Nithish464/output/github-contribution-grid-snake-dark.svg">
+</picture>
 
 ---
 
